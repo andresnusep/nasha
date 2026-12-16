@@ -1,12 +1,12 @@
 {
-  "date": "MAR 07",
-  "day": 7,
-  "month": 2,
-  "year": 2027,
-  "dow": "SUN",
+  "date": "JAN 31",
+  "day": 31,
+  "month": 0,
+  "year": 2026,
+  "dow": "SAT",
   "venue": "The Latin Experience - Brunch",
   "city": "Amsterdam, NL",
-  "status": "UPCOMING",
+  "status": "PLAYED",
   "kind": "Resident DJ",
   "time": "11:00 – 16:00",
   "tickets": "https://www.thelatinxperience.com/"
