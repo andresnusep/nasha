@@ -181,15 +181,10 @@ function MixesA({ D, playingIdx, setPlayingIdx, progress, isPlaying, setIsPlayin
         <div className="bento-card" style={{
           gridColumn: 'span 12', background: accent, color: '#000', padding: '24px 28px',
         }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
-            <div>
-              <div style={{ fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '0.18em' }}>◉ LIBRARY</div>
-              <div style={{ fontSize: 'clamp(48px, 7vw, 96px)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 0.9, marginTop: 6 }}>
-                MIXES
-              </div>
-            </div>
-            <div style={{ fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '0.12em', textAlign: 'right', maxWidth: 280 }}>
-              NEW DROPS EVERY WEDNESDAY.<br />SORTED BY ENERGY, NOT DATE.
+          <div>
+            <div style={{ fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '0.18em' }}>◉ LIBRARY</div>
+            <div style={{ fontSize: 'clamp(48px, 7vw, 96px)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 0.9, marginTop: 6 }}>
+              MIXES
             </div>
           </div>
         </div>
