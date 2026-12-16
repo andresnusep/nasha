@@ -66,7 +66,7 @@ export function DeckA({ tweaks = {} }) {
           borderBottom: '1px solid rgba(0,0,0,0.2)',
         }}>
           <Marquee speed={40}>
-            NOW SPINNING · {currentMix.title} · {currentMix.genre} · BOOKING OPEN FOR Q3 2026 · NEW MIX EVERY WEDNESDAY · AMSTERDAM · SANTIAGO · MEDELLÍN
+            NOW SPINNING · {currentMix.title} · {currentMix.genre} · BOOKING OPEN FOR Q1 2027 · AMSTERDAM · SANTIAGO · MEDELLÍN
           </Marquee>
         </div>
       )}
@@ -650,7 +650,7 @@ function AboutA({ D, accent }) {
             <PhotoPlaceholder label="PORTRAIT — NASHA" />
           )}
           <div style={{ fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '0.1em' }}>
-            PHOTO: __________<br />USE: EDITORIAL / POSTER
+            PHOTO: Andres Nuñez<br />USE: EDITORIAL / POSTER
           </div>
         </div>
 
@@ -804,9 +804,6 @@ function BookingA({ D, form, setForm, sent, setSent, accent }) {
             <div>📧 {D.links.email}</div>
             <div>📱 {D.links.instagram}</div>
             <div>🎧 soundcloud{D.links.soundcloud}</div>
-          </div>
-          <div style={{ position: 'absolute', right: 20, bottom: 20 }}>
-            <Scribble variant="circle" color="#0a0a0a" width={110} height={60} opacity={0.8} />
           </div>
         </div>
 
