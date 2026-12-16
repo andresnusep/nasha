@@ -622,6 +622,15 @@ function AboutA({ D, accent }) {
           <div style={{ maxWidth: 620, fontSize: 15, lineHeight: 1.55, color: 'var(--fg)', marginTop: 20, fontFamily: 'var(--display)', letterSpacing: '-0.002em' }}>
             {D.bio}
           </div>
+          {D.links.residency && (
+            <a href={D.links.residency} target="_blank" rel="noopener noreferrer" style={{
+              display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 16,
+              color: accent, textDecoration: 'none', fontFamily: 'var(--mono)',
+              fontSize: 11, letterSpacing: '0.12em', fontWeight: 700,
+            }}>
+              ↗ THE LATIN EXPERIENCE
+            </a>
+          )}
           <div style={{ position: 'absolute', right: 20, bottom: 20 }}>
             <Scribble variant="arrow" color={accent} width={120} height={32} opacity={0.8} />
           </div>
@@ -704,63 +713,6 @@ function AboutA({ D, accent }) {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className="stats-grid" style={{ gridColumn: 'span 12', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12 }}>
-          {[
-            { k: '24', l: 'MIXES RELEASED', sub: 'Since Jan 2023' },
-            { k: '62.9K', l: 'LIFETIME PLAYS', sub: 'Across platforms' },
-            { k: '18', l: 'GIGS PLAYED', sub: 'NL / ES / DE / CL' },
-            { k: '04', l: 'RESIDENCIES', sub: 'AMS + RTM' },
-          ].map((s, i) => (
-            <div key={i} className="bento-card" style={{
-              background: 'var(--surface)', border: '1px solid var(--border-soft)',
-              padding: 18, minHeight: 140, display: 'flex', flexDirection: 'column', justifyContent: 'space-between',
-            }}>
-              <div style={{ fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '0.15em', color: 'var(--fg-dim)' }}>{s.l}</div>
-              <div>
-                <div style={{ fontSize: 48, fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1, color: accent }}>{s.k}</div>
-                <div style={{ fontFamily: 'var(--mono)', fontSize: 10, color: 'var(--fg-dim)', marginTop: 4, letterSpacing: '0.08em' }}>{s.sub}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="bento-card" style={{ gridColumn: 'span 12', background: 'var(--bg)', padding: 0 }}>
-          <div style={{ padding: '10px 16px', fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '0.15em',
-            color: 'var(--fg-dim)', borderBottom: '1px solid var(--border)',
-            display: 'flex', justifyContent: 'space-between',
-          }}>
-            <span>◉ PRESS PHOTOS</span>
-            <span>HI-RES · CLICK TO DOWNLOAD</span>
-          </div>
-          <div className="gallery-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 4, padding: 4 }}>
-            {D.gallery.map((p, i) => (
-              <div key={i} style={{
-                aspectRatio: '1/1', background: p.tone, position: 'relative',
-                display: 'flex', alignItems: 'flex-end', padding: 10,
-                borderRadius: 8, overflow: 'hidden', cursor: 'pointer',
-              }}>
-                {p.image ? (
-                  <img src={p.image} alt={p.label}
-                    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
-                ) : (
-                  <div style={{
-                    position: 'absolute', inset: 0,
-                    background: `repeating-linear-gradient(135deg, rgba(0,0,0,0.08) 0 6px, transparent 6px 14px)`,
-                  }} />
-                )}
-                <div style={{
-                  fontFamily: 'var(--mono)', fontSize: 9,
-                  color: p.image ? '#fff' : '#000',
-                  letterSpacing: '0.1em', position: 'relative', fontWeight: 700,
-                  textShadow: p.image ? '0 1px 4px rgba(0,0,0,0.6)' : 'none',
-                }}>
-                  {p.label}
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </div>
